@@ -320,6 +320,45 @@ th {
   background: var(--surface);
 }
 
+.card-shot {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  display: block;
+  margin-top: 4px;
+}
+
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+  margin: 20px 0 28px;
+}
+
+.shot-figure {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+.shot-figure img {
+  width: 100%;
+  display: block;
+}
+
+.shot-figure figcaption {
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: #ffffff;
+}
+
 footer {
   border-top: 1px solid var(--border);
   padding: 24px 20px;
