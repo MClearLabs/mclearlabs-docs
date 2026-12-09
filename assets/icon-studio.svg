@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="vi-bg" x1="32" y1="24" x2="480" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C66E4"/>
+      <stop offset="52%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="vi-card" x1="120" y1="100" x2="392" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="vi-shadow" x="80" y="90" width="352" height="352" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1B4B" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle background -->
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#vi-bg)"/>
+  <rect x="26" y="26" width="460" height="460" rx="106" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4"/>
+
+  <!-- Subtle 2x2 icon grid motif -->
+  <g filter="url(#vi-shadow)">
+    <!-- Top-left tile: Sparkle -->
+    <rect x="104" y="104" width="136" height="136" rx="34" fill="#FFFFFF"/>
+    <path d="M172 132L182 162L212 172L182 182L172 212L162 182L132 172L162 162L172 132Z" fill="#4F46E5"/>
+
+    <!-- Top-right tile: Shield / Badge -->
+    <rect x="272" y="104" width="136" height="136" rx="34" fill="url(#vi-card)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="4"/>
+    <circle cx="340" cy="172" r="34" fill="#38BDF8"/>
+    <path d="M326 172L336 182L356 161" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Bottom-left tile: Palette / Swatches -->
+    <rect x="104" y="272" width="136" height="136" rx="34" fill="url(#vi-card)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="4"/>
+    <circle cx="152" cy="322" r="18" fill="#F97316"/>
+    <circle cx="192" cy="322" r="18" fill="#10B981"/>
+    <circle cx="152" cy="362" r="18" fill="#FACC15"/>
+    <circle cx="192" cy="362" r="18" fill="#EC4899"/>
+
+    <!-- Bottom-right tile: Crisp Vector / Rocket Star -->
+    <rect x="272" y="272" width="136" height="136" rx="34" fill="#FFFFFF"/>
+    <path d="M340 304L368 372H312L340 304Z" fill="#0C66E4" fill-opacity="0.2"/>
+    <path d="M340 306L368 372H312L340 306Z" stroke="#0C66E4" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="340" cy="306" r="11" fill="#0C66E4"/>
+    <circle cx="312" cy="372" r="9" fill="#4F46E5"/>
+    <circle cx="368" cy="372" r="9" fill="#4F46E5"/>
+  </g>
+</svg>
