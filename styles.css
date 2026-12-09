@@ -44,6 +44,9 @@ header {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-weight: 800;
   font-size: 17px;
   color: var(--text);
@@ -51,25 +54,51 @@ header {
   letter-spacing: -0.02em;
 }
 
-.brand span {
+.brand-mark {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #0c66e4, #4f46e5);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand span.brand-accent {
   color: var(--brand);
 }
 
 .nav-links {
   display: flex;
-  gap: 18px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
 .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   text-decoration: none;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 500;
+  padding: 5px 8px;
+  border-radius: 7px;
+  transition: color 0.14s ease, background 0.14s ease;
 }
 
 .nav-links a:hover {
   color: var(--brand);
+  background: var(--badge-bg);
+}
+
+.nav-ico {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  opacity: 0.85;
 }
 
 main {
