@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ClearGuide (MClearLabs)</title>
+  <link rel="stylesheet" href="../styles.css?v=5" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
+        </span>
+        MClear<span class="brand-accent">Labs</span>
+      </a>
+      <div class="nav-links">
+        <a href="./index.html">ClearGuide</a>
+        <a href="./privacy.html" style="font-weight:600;color:#4f46e5;">Privacy Policy</a>
+        <a href="../support.html">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main style="max-width: 780px; margin: 40px auto; padding: 0 20px;">
+    <article class="card" style="padding: 36px;">
+      <span class="pill" style="margin-bottom: 12px;">100% Local-First · Zero Cloud Upload</span>
+      <h1 style="margin-top: 8px;">Privacy Policy — ClearGuide</h1>
+      <p style="color:#64748b; font-size: 13px; margin-bottom: 24px;">
+        Last updated: December 17, 2026 · Publisher: MClearLabs
+      </p>
+
+      <h2>1. Core Privacy Principle</h2>
+      <p>
+        <strong>ClearGuide</strong> is designed from the ground up as a <strong>100% Local-First</strong> Chrome extension.
+        We do <strong>not</strong> collect, transmit, store, sell, or analyze your screenshots, guides, browsing history, or page content on any external server.
+      </p>
+
+      <h2>2. Local Data Storage</h2>
+      <ul>
+        <li>All captured screenshots (compressed locally in WebP), step titles, annotations, and settings are stored strictly inside your own browser using <code>IndexedDB</code> and <code>chrome.storage.local</code>.</li>
+        <li>Sensitive input values (such as <code>type="password"</code>, credit card fields, OTPs, and IBANs) are never recorded.</li>
+        <li>When exporting to PDF, HTML, or Markdown, GDPR redaction boxes are permanently pixelated into the exported image locally in your browser.</li>
+      </ul>
+
+      <h2>3. Optional Pro License Validation</h2>
+      <p>
+        If you voluntarily purchase and activate a Pro license key, the extension sends only your license key and a generic browser instance name (<code>"ClearGuide Chrome"</code>) to our Merchant of Record, <strong>Lemon Squeezy</strong> (<code>api.lemonsqueezy.com</code>), solely to verify license validity. No screenshots or guide data are ever included in these requests.
+      </p>
+
+      <h2>4. Chrome Permissions Justification</h2>
+      <ul>
+        <li><strong>activeTab &amp; scripting</strong>: inject the recording helper only on the tab you explicitly choose to record.</li>
+        <li><strong>tabs</strong>: capture the visible viewport of the recorded tab and re-attach the recorder if you navigate across pages during a session.</li>
+        <li><strong>storage &amp; unlimitedStorage</strong>: store your guides and WebP screenshots locally on your device.</li>
+        <li><strong>host_permissions (http/https)</strong>: allow seamless multi-page workflow recording across any site you document. No scripts run on any page when you are not actively recording.</li>
+      </ul>
+
+      <h2>5. Contact</h2>
+      <p>
+        For any privacy or GDPR question, contact MClearLabs at
+        <a href="mailto:mathcodeapp@gmail.com">mathcodeapp@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 MClearLabs · ClearGuide</p>
+  </footer>
+</body>
+</html>
