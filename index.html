@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MClearLabs — Atlassian Forge Apps</title>
-  <link rel="stylesheet" href="./styles.css?v=5" />
+  <title>MClearLabs — Privacy-First Atlassian Forge Apps &amp; Local-First Tools</title>
+  <meta name="description" content="MClearLabs builds 100% Forge (Runs on Atlassian) apps for Confluence Cloud — Q&A & FAQ Studio, Image Editor & Markup, Icon Studio — and ClearGuide, a 100% local-first GDPR SOP recorder for Chrome, Edge & Firefox." />
+  <link rel="canonical" href="https://mclearlabs.com/" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
 </head>
 <body>
   <header>
@@ -16,36 +18,23 @@
         MClear<span class="brand-accent">Labs</span>
       </a>
       <div class="nav-links">
-        <a href="./icon-studio/docs.html">
-          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="17.5" r="3.5"/></svg>
-          Icon Studio
-        </a>
-        <a href="./image-editor/docs.html">
-          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
-          Image Editor &amp; Markup
-        </a>
-        <a href="./privacy.html">
-          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-          Privacy Policy
-        </a>
-        <a href="./eula.html">
-          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          EULA
-        </a>
-        <a href="./support.html">
-          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg>
-          Support
-        </a>
+        <a href="./qa-faq/docs.html">Q&amp;A &amp; FAQ</a>
+        <a href="./image-editor/docs.html">Image Editor</a>
+        <a href="./icon-studio/docs.html">Icon Studio</a>
+        <a href="./clearguide/index.html">ClearGuide</a>
+        <a href="./alternatives/index.html">Alternatives</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./support.html">Support</a>
       </div>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <span class="pill">100% Forge · Runs on Atlassian</span>
-      <h1>Fast, privacy-first apps for Confluence Cloud</h1>
+      <span class="pill">100% Forge · Runs on Atlassian · Local-First GDPR</span>
+      <h1>Fast, privacy-first apps for Confluence Cloud &amp; modern teams</h1>
       <p class="lead">
-        MClearLabs builds modern, zero-egress Atlassian Forge applications. Your pages, icons, and screenshots never leave Atlassian Cloud—no external servers, no tracking, no third-party databases.
+        MClearLabs builds zero-egress Atlassian Forge applications and local-first browser utilities. Your team's Q&amp;A, icons, screenshots, and SOP guides never leave Atlassian Cloud or your browser—no external servers, no tracking, no third-party databases.
       </p>
       <div class="trust-strip">
         <span class="trust-item">
@@ -67,7 +56,64 @@
       </div>
     </section>
 
+    <div class="callout" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+      <div>
+        <strong>Atlassian Connect End of Support (Jan 31, 2027):</strong> Replacing legacy Connect plugins on Confluence Cloud?
+      </div>
+      <a class="btn btn-primary" href="./alternatives/index.html" style="padding:7px 13px;font-size:13px;">Browse Forge Migration Guides →</a>
+    </div>
+
+    <h2>Atlassian Confluence Cloud Apps (100% Forge · Runs on Atlassian)</h2>
+
     <section class="grid">
+      <article class="card">
+        <div class="card-head">
+          <img src="./assets/qa-faq.svg" alt="Q&A & FAQ Studio logo" class="app-logo" width="56" height="56" />
+          <div>
+            <span class="pill" style="margin-bottom: 4px;">Confluence Cloud · Space Q&amp;A + Macro</span>
+            <h3>Q&amp;A &amp; FAQ Studio for Confluence</h3>
+          </div>
+        </div>
+        <p>
+          Space-isolated Q&amp;A portal and live FAQ accordion macros with full-text search across answers, 1-click <strong>Promote to Confluence Page</strong>, space moderators, Tag Manager, and CSV/JSON backup.
+        </p>
+        <div class="feature-pills">
+          <span class="feature-pill">Full-Text Answer Search</span>
+          <span class="feature-pill">Accordion FAQ Macro</span>
+          <span class="feature-pill">Promote to Page</span>
+          <span class="feature-pill">CSV / JSON</span>
+        </div>
+        <img src="./assets/screenshots/qa-faq-space.png?v=6" alt="Q&A & FAQ Studio for Confluence space page" class="card-shot" />
+        <div class="card-actions">
+          <a class="btn btn-primary" href="./qa-faq/docs.html">Read Documentation</a>
+          <a class="btn btn-secondary" href="./alternatives/questions-for-confluence/index.html">Compare &amp; Migrate</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <img src="./assets/image-editor.svg" alt="Image Editor & Markup logo" class="app-logo" width="56" height="56" />
+          <div>
+            <span class="pill" style="margin-bottom: 4px;">Confluence Cloud · Non-Destructive</span>
+            <h3>Image Editor &amp; Markup for Confluence</h3>
+          </div>
+        </div>
+        <p>
+          Annotate and edit screenshots directly inside Confluence: freehand draw, arrows, numbered steps, editable text callouts, crop, rotate, and irreversible GDPR pixelation.
+        </p>
+        <div class="feature-pills">
+          <span class="feature-pill">Non-Destructive</span>
+          <span class="feature-pill">GDPR Pixelation</span>
+          <span class="feature-pill">Ctrl+V Paste</span>
+          <span class="feature-pill">Lightbox &amp; PDF</span>
+        </div>
+        <img src="./assets/screenshots/image-editor-studio.png?v=5" alt="Image Editor & Markup for Confluence studio" class="card-shot" />
+        <div class="card-actions">
+          <a class="btn btn-primary" href="./image-editor/docs.html">Read Documentation</a>
+          <a class="btn btn-secondary" href="./alternatives/sketch-image-editor-forge/index.html">Compare &amp; Migrate</a>
+        </div>
+      </article>
+
       <article class="card">
         <div class="card-head">
           <img src="./assets/icon-studio.svg" alt="Icon Studio logo" class="app-logo" width="56" height="56" />
@@ -83,36 +129,38 @@
           <span class="feature-pill">6,200+ Icons</span>
           <span class="feature-pill">156 Tech Brands</span>
           <span class="feature-pill">Image → SVG</span>
-          <span class="feature-pill">Gradients &amp; PDF</span>
+          <span class="feature-pill">Zero Scopes</span>
         </div>
         <img src="./assets/screenshots/icon-studio-modal.png?v=5" alt="Icon Studio for Confluence modal" class="card-shot" />
         <div class="card-actions">
           <a class="btn btn-primary" href="./icon-studio/docs.html">Read Documentation</a>
-          <a class="btn btn-secondary" href="./support.html">Support</a>
+          <a class="btn btn-secondary" href="./alternatives/icons-for-confluence-forge/index.html">Compare &amp; Migrate</a>
         </div>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <img src="./assets/image-editor.svg" alt="Image Editor & Markup logo" class="app-logo" width="56" height="56" />
+          <span class="brand-mark" style="width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,#4f46e5,#6366f1);box-shadow:0 6px 16px rgba(79,70,229,0.28);" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.8" fill="#fb7185" stroke="none"/></svg>
+          </span>
           <div>
-            <span class="pill" style="margin-bottom: 4px;">Confluence Cloud · Non-Destructive</span>
-            <h3>Image Editor &amp; Markup for Confluence</h3>
+            <span class="pill" style="margin-bottom: 4px;">Chrome · Edge · Firefox · Local-First</span>
+            <h3>ClearGuide — GDPR SOP Recorder</h3>
           </div>
         </div>
         <p>
-          Annotate and edit screenshots directly inside Confluence: freehand draw, arrows, numbered steps, editable text callouts, crop, rotate, and irreversible RGPD pixelation.
+          Turn clicks into clean step-by-step guides &amp; SOPs 100% locally in your browser—with automatic GDPR PII redaction, 1-click Smart Zoom, Konva annotations, and PDF/HTML/Markdown/Confluence export.
         </p>
         <div class="feature-pills">
-          <span class="feature-pill">Non-Destructive</span>
-          <span class="feature-pill">RGPD Pixelation</span>
-          <span class="feature-pill">Ctrl+V Paste</span>
-          <span class="feature-pill">Lightbox &amp; PDF</span>
+          <span class="feature-pill">100% Local (IndexedDB)</span>
+          <span class="feature-pill">Auto-Redact GDPR</span>
+          <span class="feature-pill">Smart Zoom</span>
+          <span class="feature-pill">PDF · HTML · MD</span>
         </div>
-        <img src="./assets/screenshots/image-editor-studio.png?v=5" alt="Image Editor & Markup for Confluence studio" class="card-shot" />
+        <img src="./assets/screenshots/clearguide-01-studio.png?v=6" alt="ClearGuide local-first SOP studio" class="card-shot" />
         <div class="card-actions">
-          <a class="btn btn-primary" href="./image-editor/docs.html">Read Documentation</a>
-          <a class="btn btn-secondary" href="./support.html">Support</a>
+          <a class="btn btn-primary" href="./clearguide/index.html">Explore ClearGuide</a>
+          <a class="btn btn-secondary" href="./alternatives/scribe-local-gdpr-alternative/index.html">vs Scribe / Tango</a>
         </div>
       </article>
     </section>
@@ -120,10 +168,11 @@
 
   <footer>
     © 2026–2027 MClearLabs ·
+    <a href="./alternatives/index.html">Alternatives &amp; Migrations</a>
     <a href="./privacy.html">Privacy Policy</a>
     <a href="./eula.html">EULA</a>
     <a href="./support.html">Support</a>
   </footer>
-  <script src="./lightbox.js?v=5" defer></script>
+  <script src="./lightbox.js?v=6" defer></script>
 </body>
 </html>

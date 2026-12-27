@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation — Q&amp;A &amp; FAQ Studio for Confluence | MClearLabs</title>
+  <meta name="description" content="Official documentation for Q&A & FAQ Studio for Confluence Cloud: space-isolated Q&A, full-text search across answers, interactive FAQ accordion macro, 1-click Promote to Page, moderators, and CSV/JSON export. 100% Forge Runs on Atlassian." />
+  <link rel="canonical" href="https://mclearlabs.com/qa-faq/docs.html" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
+        </span>
+        MClear<span class="brand-accent">Labs</span>
+      </a>
+      <div class="nav-links">
+        <a href="./docs.html" style="font-weight:600;color:#4f46e5;">Q&amp;A &amp; FAQ</a>
+        <a href="../image-editor/docs.html">Image Editor</a>
+        <a href="../icon-studio/docs.html">Icon Studio</a>
+        <a href="../clearguide/index.html">ClearGuide</a>
+        <a href="../alternatives/index.html">Alternatives</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../support.html">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <span class="pill">100% Forge · Runs on Atlassian · Space-Isolated</span>
+    <h1>Q&amp;A &amp; FAQ Studio for Confluence — Documentation</h1>
+    <p class="lead">
+      Turn repetitive Slack/Teams questions into a searchable, space-isolated knowledge base and live FAQ macro—complete with full-text answer search, verified answers, 1-click <strong>Promote to Confluence Page</strong>, space moderators, CSV/JSON export, native Dark Mode, and crisp PDF printing.
+    </p>
+
+    <div class="callout">
+      <strong>Security &amp; Privacy Guarantee:</strong> Q&amp;A &amp; FAQ Studio is built <strong>100% on Atlassian Forge (<em>Runs on Atlassian</em>)</strong> with zero external servers. All Q&amp;A records, votes, tags, and moderator settings stay strictly inside Atlassian Forge Storage (<code>@forge/kvs</code>) partitioned per Confluence Space ID.
+    </div>
+
+    <div class="shot-grid">
+      <figure class="shot-figure">
+        <img src="../assets/screenshots/qa-faq-space.png?v=6" alt="Q&A & FAQ Studio space page with full-text search and KPIs" />
+        <figcaption>Space Q&amp;A &amp; FAQ hub: full-text search across titles &amp; answers, KPIs, tags &amp; pinned FAQ order</figcaption>
+      </figure>
+      <figure class="shot-figure">
+        <img src="../assets/screenshots/qa-faq-detail-promote.png?v=6" alt="Verified accepted answer and 1-click Promote to Confluence Page" />
+        <figcaption>Verified accepted answers with Helpful votes &amp; 1-click Promote to Confluence Page (API v2)</figcaption>
+      </figure>
+      <figure class="shot-figure">
+        <img src="../assets/screenshots/qa-faq-macro-config.png?v=6" alt="Interactive FAQ Accordion macro embedded on a Confluence page with Live Preview" />
+        <figcaption>Interactive FAQ macro (Accordion / Expanded / Compact) with live search &amp; Live Preview configurator</figcaption>
+      </figure>
+      <figure class="shot-figure">
+        <img src="../assets/screenshots/qa-faq-dark-governance.png?v=6" alt="Confluence Dark Mode governance, Moderator Picker, Tag Manager and CSV/JSON export" />
+        <figcaption>Native Dark Mode, Space Moderator Picker, Tag Manager &amp; Excel CSV / JSON backup</figcaption>
+      </figure>
+    </div>
+
+    <h2>1. Two Integrated Entry Points</h2>
+    <ul>
+      <li><strong>Space Page (<code>Q&amp;A &amp; FAQ</code> in your Space Sidebar):</strong> Dedicated per-space Q&amp;A portal with clickable KPIs, instant full-text search (searching titles, question bodies, answers, and tags), status/tag filters, pagination, voting, pinning, and custom FAQ ordering.</li>
+      <li><strong>Interactive Macro (<code>/Q&amp;A &amp; FAQ Studio</code> on any Confluence Page):</strong> Embed live questions <em>and</em> their accepted answers directly on onboarding hubs, IT portals, or product homepages—without manual copy-pasting.</li>
+    </ul>
+
+    <h2>2. Core Features Built From Real Admin Feedback</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>How it works</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Full-Text Search</strong></td><td>Searches titles, full question bodies, all answer bodies, and tags instantly with zero lag.</td></tr>
+        <tr><td><strong>Interactive FAQ Macro</strong></td><td>Choose <strong>Accordion</strong>, <strong>Expanded</strong>, or <strong>Compact</strong> layout with Live Preview. Filter by Pinned FAQs, Resolved, or specific Tags; toggle inline search, <em>Helpful</em> votes, <em>Last verified</em> date, and inline <em>Ask a Question</em>.</td></tr>
+        <tr><td><strong>1-Click Promote to Page</strong></td><td>Convert any resolved Q&amp;A thread into a structured Confluence page (ADF via Confluence API v2) with a persistent <em>Open Promoted Page</em> link.</td></tr>
+        <tr><td><strong>Space Governance &amp; Moderators</strong></td><td>Restrict who can answer, accept official answers, or create tags. Assign moderators using the native Confluence API v2 User Picker.</td></tr>
+        <tr><td><strong>Tag Manager</strong></td><td>Rename, merge duplicate tags, or clean unused tags across an entire space in one click.</td></tr>
+        <tr><td><strong>Zero Lock-In (CSV &amp; JSON)</strong></td><td>Export your full space Q&amp;A to Excel-ready CSV (UTF-8 BOM) or JSON anytime, and import JSON archives for migration or backup.</td></tr>
+        <tr><td><strong>Dark Mode &amp; Print-Safe PDF</strong></td><td>Adapts natively to Confluence Light &amp; Dark themes. PDF exports automatically expand all accordion answers cleanly.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Migrating from Legacy Connect Apps?</h2>
+    <p>
+      Replacing <em>Questions for Confluence</em> or <em>EliteSoft Questions &amp; Answers</em> (Connect End of Support: January 31, 2027)? Read our <a href="../alternatives/questions-for-confluence/index.html">step-by-step migration &amp; comparison guide</a>.
+    </p>
+
+    <h2>4. Need Help?</h2>
+    <p>Visit our <a href="../support.html">Support page</a> to reach the MClearLabs team (responses within 1–2 business days).</p>
+  </main>
+
+  <footer>
+    © 2026–2027 MClearLabs ·
+    <a href="../alternatives/index.html">Alternatives &amp; Migrations</a>
+    <a href="../privacy.html">Privacy Policy</a>
+    <a href="../eula.html">EULA</a>
+    <a href="../support.html">Support</a>
+  </footer>
+  <script src="../lightbox.js?v=6" defer></script>
+</body>
+</html>

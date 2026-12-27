@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="qa-bg" x1="24" y1="24" x2="488" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="qa-badge" x1="318" y1="296" x2="438" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="qa-shadow" x="64" y="76" width="400" height="360" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1B4B" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle background matching MClearLabs family -->
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#qa-bg)"/>
+  <rect x="26" y="26" width="460" height="460" rx="106" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4"/>
+
+  <g filter="url(#qa-shadow)">
+    <!-- Perfectly symmetric Q&A speech bubble -->
+    <path d="M96 146 Q96 100 142 100 H354 Q400 100 400 146 V278 Q400 324 354 324 H222 L158 378 Q146 387 146 372 V324 H142 Q96 324 96 278 Z" fill="#FFFFFF" fill-opacity="0.97"/>
+
+    <!-- Centered crisp question mark glyph -->
+    <path d="M219 175 C219 152 236 138 258 138 C280 138 296 151 296 171 C296 186 288 196 274 205 C262 212 258 218 258 229 V235 H234 V227 C234 210 241 200 256 191 C266 185 271 180 271 172 C271 163 265 158 256 158 C247 158 240 164 240 175 H219 Z" fill="#4338CA"/>
+    <circle cx="246" cy="264" r="14" fill="#4338CA"/>
+
+    <!-- Accepted answer green check badge -->
+    <circle cx="378" cy="356" r="74" fill="#FFFFFF"/>
+    <circle cx="378" cy="356" r="60" fill="url(#qa-badge)"/>
+    <path d="M349 357 L369 377 L408 336" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
