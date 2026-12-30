@@ -46,7 +46,7 @@
       <ul>
         <li>All captured screenshots (compressed locally in WebP), step titles, annotations, and settings are stored strictly inside your own browser using <code>IndexedDB</code> and <code>chrome.storage.local</code>.</li>
         <li>Sensitive input values (such as <code>type="password"</code>, credit card fields, OTPs, and IBANs) are never recorded.</li>
-        <li>When exporting to PDF, HTML, or Markdown, GDPR redaction boxes are permanently pixelated into the exported image locally in your browser.</li>
+        <li>In every export, including the editable <code>.sop.json</code> archive, redaction boxes replace the covered pixels with a solid block, locally in your browser. The original screenshot stays in your browser's local storage until you delete the step or the guide.</li>
       </ul>
 
       <h2>3. Optional Pro License Validation</h2>

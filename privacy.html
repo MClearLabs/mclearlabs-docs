@@ -44,7 +44,7 @@
     <h2>2. Data Stored Strictly Inside Atlassian Cloud</h2>
     <ul>
       <li><strong>Q&amp;A &amp; FAQ Studio for Confluence:</strong> Questions, answers, tags, votes, pinned FAQ ordering, and space moderator settings are stored exclusively in Atlassian Forge Storage (<code>@forge/kvs</code>) partitioned per Confluence Space ID. Author names/avatars are resolved on-demand via Confluence Cloud API v2 and never exported externally. Promoting a Q&amp;A creates a standard Confluence page inside the same space via Confluence API v2.</li>
-      <li><strong>Image Editor &amp; Markup for Confluence:</strong> Image files are stored strictly as standard Confluence page attachments on your instance. Non-destructive annotation geometry (shapes, crop, rotation metadata) is stored in Atlassian Forge Storage scoped to your Confluence site.</li>
+      <li><strong>Image Editor &amp; Markup for Confluence:</strong> Image files are stored strictly as standard Confluence page attachments on your instance. Non-destructive annotation geometry (shapes, crop, rotation metadata) is stored in Atlassian Forge Storage scoped to your Confluence site. To keep annotations editable, the app may attach a second image file (<code>.base.png</code>) to the page; it contains the same redactions as the saved image. The app moves an attachment to the trash only when you ask it to.</li>
       <li><strong>Icon Studio for Confluence:</strong> Requires zero Confluence API scopes (<code>scopes: []</code>). Icon settings (selected icon, colors, size, optional label/link, or custom sanitized SVG) are stored solely within the Confluence macro parameters on your page. Recently used icon IDs are stored locally in your browser's <code>localStorage</code>.</li>
     </ul>
 
@@ -55,7 +55,7 @@
 
     <h2>4. Security &amp; Compliance</h2>
     <p>
-      All image processing, irreversible GDPR pixelation, Markdown rendering (zero-XSS), and SVG sanitization happen locally inside the user's web browser or Atlassian's isolated Forge runtime. We do not collect, sell, rent, or share personal information.
+      All image processing, image redaction, Markdown rendering (zero-XSS), and SVG sanitization happen locally inside the user's web browser or Atlassian's isolated Forge runtime. We do not collect, sell, rent, or share personal information.
     </p>
 
     <h2>5. Contact</h2>

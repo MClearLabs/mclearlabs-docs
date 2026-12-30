@@ -8,7 +8,7 @@ Official public documentation, Privacy Policy, EULA, and Support portal for **MC
 
 - **Icon Studio for Confluence** — 6,200+ crisp vector icons, 156 tech brands, and client-side Custom SVG / Image-to-SVG converter (`scopes: []`, 100% Forge).
   - [Documentation](https://mclearlabs.github.io/mclearlabs-docs/icon-studio/docs.html)
-- **Image Editor & Markup for Confluence** — Non-destructive screenshot editor & markup studio with arrows, freehand draw, numbered steps, editable text, crop, and irreversible RGPD pixelation (100% Forge).
+- **Image Editor & Markup for Confluence** — Non-destructive screenshot editor & markup studio with arrows, freehand draw, numbered steps, editable text, crop, and opaque redaction (100% Forge).
   - [Documentation](https://mclearlabs.github.io/mclearlabs-docs/image-editor/docs.html)
 
 ## Legal & Support
