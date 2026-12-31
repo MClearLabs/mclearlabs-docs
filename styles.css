@@ -523,3 +523,58 @@ footer a {
 footer a:hover {
   color: var(--brand);
 }
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 16px;
+}
+
+[id] {
+  scroll-margin-top: 80px;
+}
+
+@media (max-width: 720px) {
+  header {
+    position: static;
+  }
+  .nav {
+    padding: 12px 20px 8px;
+    gap: 6px;
+  }
+  .nav-links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: calc(100% + 40px);
+    margin: 0 -20px;
+    padding: 0 12px;
+    gap: 4px;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+  .nav-links a {
+    white-space: nowrap;
+    padding: 10px 8px;
+  }
+  main {
+    padding-top: 24px;
+  }
+  .hero {
+    padding: 28px 22px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  .shot-grid {
+    grid-template-columns: 1fr;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 8px;
+  }
+}
