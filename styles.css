@@ -66,6 +66,14 @@ header {
   flex-shrink: 0;
 }
 
+img.brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 0;
+  background: none;
+  display: block;
+}
+
 .brand span.brand-accent {
   color: var(--brand);
 }
