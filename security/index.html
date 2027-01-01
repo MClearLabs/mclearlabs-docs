@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security and data handling | MClearLabs</title>
+  <meta name="description" content="What each MClearLabs product stores, where the data stays and which permissions it needs." />
+  <link rel="canonical" href="https://mclearlabs.com/security/" />
+  <meta property="og:title" content="Security and data handling | MClearLabs" />
+  <meta property="og:description" content="What each MClearLabs product stores, where the data stays and which permissions it needs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mclearlabs.com/security/" />
+  <link rel="icon" href="../assets/mclearlabs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/mclearlabs-180.png" />
+  <link rel="stylesheet" href="../styles.css?v=10" />
+</head>
+<body>
+  <!-- layout:header (edit tools/layout.mjs) -->
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/mclearlabs.svg" alt="" width="34" height="34" />MClearLabs</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="../confluence/index.html">Confluence</a><a href="../browser-extensions/index.html">Browser extensions</a><a href="../security/index.html" aria-current="page">Security</a><a href="../support.html">Support</a><a href="../index.html#about">About</a></nav>
+  </div></header>
+  <!-- /layout:header -->
+
+<main id="main" class="wide">
+
+<section class="hero plain"><div class="wrap">
+<div><h1>Security and data handling</h1>
+<p>What each product stores, where it stays and what the product can access. If your review needs more, write to us.</p>
+<div class="row"><a class="btn light" href="mailto:contact@mclearlabs.com?subject=Security%20review">Ask a security question</a></div></div>
+</div></section>
+
+<section class="band" id="confluence"><div class="wrap">
+<div class="head"><h2>Confluence apps</h2><p>All three are built on Atlassian Forge and run on Atlassian’s platform. They don’t connect to any outside server, and they contain no analytics or tracking.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>App</th><th>What it stores, and where</th><th>Access to Confluence</th></tr></thead><tbody>
+<tr><th scope="row">Image Editor &amp; Markup</th><td data-l="What it stores, and where">Images as page attachments; editable annotations in Atlassian Forge storage</td><td data-l="Access to Confluence">Read pages and attachments, save attachments, move old copies to the trash</td></tr>
+<tr><th scope="row">Q&amp;A &amp; FAQ Studio</th><td data-l="What it stores, and where">Questions, answers, tags, votes and settings in Atlassian Forge storage</td><td data-l="Access to Confluence">Read spaces, pages and users, search, create a page when you promote an answer</td></tr>
+<tr><th scope="row">Icon Studio</th><td data-l="What it stores, and where">The icon and its style in the Confluence page; recent icons in your browser</td><td data-l="Access to Confluence">None</td></tr>
+</tbody></table></div>
+<div class="row"><a href="../privacy.html">Privacy policy for Confluence apps</a></div>
+</div></section>
+
+<section class="band pale" id="redaction"><div class="wrap split">
+<div class="copy"><h2>What redaction does</h2>
+<p>In Image Editor and ClearGuide, a solid block replaces the pixels underneath. They are not in the image you save or export.</p>
+<ul><li>Image Editor lists earlier copies on the page that were not redacted and offers to move them to the trash. A space admin can restore them until they are permanently deleted.</li><li>ClearGuide keeps the original screenshot in your browser until you delete the step or the guide.</li><li>Always check an image before you share it. No tool can guarantee that it finds everything private.</li></ul></div>
+<figure class="frame crop"><img src="../assets/screenshots/image-editor-studio.png" width="2048" height="1224" alt="A screenshot in Image Editor with an email and a key covered by solid blocks"></figure>
+</div></section>
+
+<section class="band" id="browser"><div class="wrap">
+<div class="head"><h2>ClearGuide browser extension</h2><p>Guides, screenshots and settings are stored in your browser, on your device.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Permission</th><th>Why ClearGuide needs it</th></tr></thead><tbody>
+<tr><th scope="row">Active tab and scripting</th><td data-l="Why">Start the recorder in the tab you choose</td></tr>
+<tr><th scope="row">Tabs</th><td data-l="Why">Take screenshots and keep recording when you move to another page</td></tr>
+<tr><th scope="row">Storage</th><td data-l="Why">Keep guides and screenshots on your device</td></tr>
+<tr><th scope="row">Access to websites</th><td data-l="Why">Record a task that spans several sites. Nothing runs on a page unless you are recording</td></tr>
+</tbody></table></div>
+<p class="note">Activating a Pro license sends the license key and a browser label to our license service, which checks it with Creem, our payment provider. No guides or screenshots are sent.</p>
+<div class="row"><a href="../clearguide/privacy.html">Privacy policy for ClearGuide</a></div>
+</div></section>
+</main>
+
+  <!-- layout:footer (edit tools/layout.mjs) -->
+  <footer><div class="wrap">
+    <div><a class="brand" href="../index.html"><img src="../assets/mclearlabs.svg" alt="" width="34" height="34" />MClearLabs</a><p>Software for clear, careful documentation.</p><p>© 2026–2027 MClearLabs</p></div>
+    <div><b>Confluence</b><a href="../confluence/index.html">All apps</a><a href="../image-editor/index.html">Image Editor</a><a href="../qa-faq/docs.html">Q&amp;A &amp; FAQ Studio</a><a href="../icon-studio/docs.html">Icon Studio</a></div>
+    <div><b>Browser</b><a href="../browser-extensions/index.html">All extensions</a><a href="../clearguide/index.html">ClearGuide</a><a href="../clearguide/privacy.html">ClearGuide privacy</a></div>
+    <div><b>Company</b><a href="../security/index.html" aria-current="page">Security</a><a href="../support.html">Support</a><a href="../alternatives/index.html">Comparisons</a><a href="../privacy.html">Privacy</a><a href="../eula.html">License terms</a></div>
+  </div></footer>
+  <script src="../menu.js?v=10" defer></script>
+  <!-- /layout:footer -->
+</body>
+</html>

@@ -2,8 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mclearlabs.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mclearlabs.com/confluence/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mclearlabs.com/browser-extensions/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mclearlabs.com/security/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mclearlabs.com/image-editor/</loc>
